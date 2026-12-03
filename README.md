@@ -103,3 +103,16 @@ Open:
 ```text
 http://localhost:5000
 ```
+
+## API
+
+| Method | Endpoint | Purpose |
+|---|---|---|
+| GET | `/api/recommend?user_id=U00192&algo=hybrid&top_n=6` | Recommendations for a known user; `algo` is `hybrid`, `svd`, `user_cf` or `item_cf` |
+| GET | `/api/similar?product_id=P101&top_n=5` | Content-based similar products |
+| GET | `/api/trending?top_n=6` | Trending products (last 90 days) |
+| POST | `/api/guest_recommend` | Cold-start picks from a basket: `{"products": [{"product_id": "P101", "interaction": "add_to_cart"}], "top_n": 6}` |
+| GET | `/api/history/<user_id>` | A user's recent interactions |
+| GET | `/api/catalogue` | Product catalogue |
+| GET | `/api/stats` | Dataset statistics |
+| GET | `/api/evaluate` | Precision@5 per model on the temporal 80/20 split |
