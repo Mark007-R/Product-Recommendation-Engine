@@ -58,7 +58,7 @@ Interaction weights:
 ### 1. Clone and enter project
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/Mark007-R/Product-Recommendation-Engine.git
 cd Product-Recommendation-Engine
 ```
 
@@ -69,6 +69,13 @@ Windows PowerShell:
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
+```
+
+macOS / Linux:
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
 ```
 
 ### 3. Install dependencies
